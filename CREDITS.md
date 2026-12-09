@@ -19,7 +19,10 @@ Saffron Drift (named Glasswind until 0.7.1) is an original game. The basin, the 
 - The Dry Falls and the Oasis (spillway, stairs, pool stones, palms): `models/falls.glb`, made for the game in Blender by `tools/models/falls.py` from the approved reference `art_src/reference/falls_b.jpg` (0.11.0).
 - The ruins kit (broken wall, seated statue, wind vanes, carved pillar, empty camp): models made for Saffron Drift in Blender from code (`tools/models/ruins.py`), from the approved reference `art_src/reference/ruins_c.jpg` (G8.4, 0.11.0).
 - The Leaning Tower (`models/leaning_tower.glb`): made for the game in Blender from the approved reference `art_src/reference/tower_b.jpg`, built from code by `tools/models/leaning_tower.py` (0.11.0).
-- The terrain, bike, start screen and icon: drawn in code. The landmarks were gray boxes until 0.11.0.
+- The terrain, bike and start screen: drawn in code. The landmarks were gray boxes until 0.11.0, the people and the icon until 0.12.0.
+- The APK icon (0.12.0): `icon_src/icon_master.png` and `icon_src/icon_mono_master.png`, made from BC-approved Nano Banana (Gemini) art for the game, `art_src/reference/icon_b.jpg` (G8.6, G8.8). Every size comes from it with `tools/common/make_icons.py` (G6.10).
+- The people at camp (0.12.0): Elder Suna, Mira, Rana, Kip, Pell and Sef (`models/people/`), made for Saffron Drift through Gemini (front, side and back views from the approved lineup `art_src/reference/people_b.jpg`) and Meshy (the models), from original reference art approved by BC (G8.3, G8.4, G8.5). Rigged, posed and given their Idle and Talk motions in Blender 5.3 from code (`tools/models/people.py`), which also makes the small props (Suna's staff, Mira's pick, Pell's jar, Sef's spyglass, Ilo's ladle).
+- Taro, Ilo and Noor (0.12.0): recolors of Kip, Pell and Sef made by the same script, same rig and motions.
 
 ## Tools
 

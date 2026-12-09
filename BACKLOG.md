@@ -1,8 +1,10 @@
 # Saffron Drift: backlog (named Glasswind until 0.7.1)
 
-Updated 2026-12-08. BC decides the order. Plan: `PLAN.md`. Brief: `BRIEF.md`.
+Updated 2026-12-09. BC decides the order. Plan: `PLAN.md`. Brief: `BRIEF.md`.
 
 ## Done
+
+- v0.12.0 (2026-12-09): People and icon, the second half of the art pass (BC's picks: People B, Meshy for six, recolors for three, Icon B). Elder Suna and the five keepers are Meshy models made from Gemini views of the approved lineup. Taro, Ilo and Noor are recolors. All nine are rigged in Blender from code, stand with a calm idle, turn to face you and gesture when you talk, and carry small props (staff, pick, jar, spyglass, ladle). The APK icon is Tavi on the carpet at dusk from the approved picture. New people check.
 
 - v0.11.0 (2026-12-08): Landmarks, the first half of the art pass (BC's picks: Tower B, Ship B, Falls B, Ruins C). The Leaning Tower, the Buried Ship, the Dry Falls and its Oasis and all eight ruins are real low-poly models built in Blender from code, in place of the gray boxes. Every climb shape stays the same. The statue ruins got stepped climb shapes that follow the figure. The ship's deck coins follow the deck's slope. New models checks, one per landmark.
 
@@ -57,7 +59,8 @@ Updated 2026-12-08. BC decides the order. Plan: `PLAN.md`. Brief: `BRIEF.md`.
 
 - 2026-12-08: BC asked to plan the art pass. Plan: `ART_PASS_PLAN.md`. Decision page: https://bclark10121-cloud.github.io/bc-decisions/2026-12-08-saffron-drift-art-pass/ Drafts in `art_src/nb_0110/`.
 - BC's art pass picks (2026-12-08): Tower B, Ship B, Falls B, Ruins C, People B, Meshy for six and recolors for three, Icon B. 0.11.0 Landmarks, then 0.12.0 people and the icon.
-- Next, 0.12.0 (BC's release order): the people and the icon. Meshy for Elder Suna and the five keepers, recolors for Taro, Ilo and Noor (People B). The APK icon from Icon B. Then day and night, which unlocks the dusk homecoming.
+- Next: day and night, which unlocks the dusk homecoming (BC picks).
+- Open from 0.12.0: the people have no finger bones, so hands stay in the Meshy pose. Noor keeps Sef's beard (a recolor). People stay facing the rider after a talk. The Meshy rig failed for these models (its retarget needs toe bones), so the rig is ours in `tools/models/people.py`.
 - Open from 0.11.0: the ship's bow is flat so its hull sits on the climb shape. A pointed bow needs a stepped blocker at the front. The statue is blockier than Ruins C. The tower is taller and thinner than Tower B (the old box's shape).
 - Open from the 0.10.0 review: per-frame cost on phones (coin and scrap distance loops every frame, every coin spun every frame, HUD strings rebuilt every frame). Measure before changing (idea 36).
 
