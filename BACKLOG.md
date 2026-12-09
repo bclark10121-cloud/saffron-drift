@@ -1,8 +1,10 @@
 # Saffron Drift: backlog (named Glasswind until 0.7.1)
 
-Updated 2026-11-20. BC decides the order. Plan: `PLAN.md`. Brief: `BRIEF.md`.
+Updated 2026-12-08. BC decides the order. Plan: `PLAN.md`. Brief: `BRIEF.md`.
 
 ## Done
+
+- v0.10.0 (2026-12-08): Living basin (BC, 2026-12-08: "Build as proposed" after a full review). Own sounds for coins, scrap, charms, landings, climb grabs, fires and pattern pieces. Landing dust, carpet sand spray, pickup sparkles and a carpet glow on each pattern piece (33 and 34 in part). Lookouts fill the Map (18). New lines from all nine people after the ending, and Rana's free Homecoming gold dye with an 11th achievement (45). Fixed: goals reached before their request now count, the Oasis wet sand at the real pool, damaged-save crashes on an unknown pattern or trail colour, the Map timer, the rock charm fallback, phone rumble (vibrate permission). Kit 1.29.0.
 
 - v0.9.0 (2026-11-20): kit move (kit 1.22.0, kit rule 3). Walking, stamina, wall push and gliding on K6 explore, scrap, coins, upgrades and looks on K7 collect, places found and the revealed map on K9 explore map. Fixed: warm air sank the glide since 0.4.0 (the lift was worked out after gravity). The Map says how much of the basin you have mapped. Full screen by default in the browser (G5.11) and no 60 cap (G6.20) arrive with the kit. Save format unchanged plus the map. New `tests/kit_check.gd` and `tests/draft_check.gd`.
 
@@ -51,6 +53,9 @@ Updated 2026-11-20. BC decides the order. Plan: `PLAN.md`. Brief: `BRIEF.md`.
 
 ## Next (BC picks after his test)
 
+- Suggested 0.11.0: the art pass. Real shapes for the Leaning Tower, the Buried Ship, the Dry Falls and the ruins, and Meshy people for the nine at camp (G8.5, G8.6: reference art first, BC approves). Then 0.12.0 day and night, which unlocks the dusk homecoming.
+- Open from the 0.10.0 review: per-frame cost on phones (coin and scrap distance loops every frame, every coin spun every frame, HUD strings rebuilt every frame). Measure before changing (idea 36).
+
 - Done in v0.8.0: The Drift (see Done). Still open from its outline: a dusk homecoming once day and night exist, the site names (Red Steps and the rest) if BC wants them.
 - Was: 0.8.0 The Drift (BC, 2026-11-18): the new story. Every nomad of the Hearth Caravan takes the Drift at 16, a solo journey on the family carpet across the Ochre Basin. You go home once your carpet carries a pattern of your own.
   - The carpet: grandmother's old carpet, faded to sand color. It wakes a little more with each pattern piece. Rests on sunlit stones (fits the star stones and stone stamina).
@@ -92,7 +97,7 @@ Sources: reviews of Sable, A Short Hike, Tchia and Lil Gator Game. Size: S small
 15. * Request journal in the Menu: each open request, who asked and where to go. S Done in 0.4.0.
 16. The bike rides over to you when called (when it is in view) instead of appearing beside you. M
 17. Glide by choice: a Settings switch so the bubble opens on a press instead of on its own. S
-18. Lookouts fill the Map: reaching the top of the tower or the mast marks nearby places, like Sable's cartographers. M
+18. Lookouts fill the Map: reaching the top of the tower or the mast marks nearby places, like Sable's cartographers. M Done in 0.10.0 (tower roof, mast top, Dry Falls lip).
 
 ### Movement and fun
 
@@ -116,8 +121,8 @@ Sources: reviews of Sable, A Short Hike, Tchia and Lil Gator Game. Size: S small
 
 ### Sound, look and speed
 
-33. Music swells at a summit and the first time you ride out of Home Camp. S
-34. A sand trail behind the bike and a scarf that streams in the wind. M
+33. Music swells at a summit and the first time you ride out of Home Camp. S Own sounds for finds and landings done in 0.10.0. The music swell is still open.
+34. A sand trail behind the bike and a scarf that streams in the wind. M Sand spray and landing dust done in 0.10.0. The scarf is still open.
 35. Rumble on landings, boost and climbing over the top (Xbox controller and phone). S Done in 0.5.0.
 36. * Frame-rate budget: simpler far rocks and a phone check every release (Sable's stutter was its biggest complaint). M
 
@@ -141,7 +146,7 @@ Source: Journey (thatgamecompany, 2012). Borrow structure, never content (G4.8):
 
 43. Sparkling sand: a sand shader that glitters and shifts color with the sun. Phone frame-rate check first (idea 36, E3). M
 44. Music that follows your speed: extra music layers come in as you go faster or reach key spots. Needs the Patch.gg tracks split into parts (stems). Pairs with idea 33. M
-45. Reward for finishing: a gold carpet dye after the ending, bought with nothing, earned by finishing. Fits coins-buy-looks. S
+45. Reward for finishing: a gold carpet dye after the ending, bought with nothing, earned by finishing. Fits coins-buy-looks. S Done in 0.10.0 (Homecoming gold).
 
 Not taken: Journey's silent online companion (needs servers and moderation). A safe offline version, a computer-run nomad who rides with you for a stretch, is open for BC as a later idea.
 

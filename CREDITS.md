@@ -10,6 +10,7 @@ Saffron Drift (named Glasswind until 0.7.1) is an original game. The basin, the 
 
 - The click, blip and pick sounds are made by the studio starter tool.
 - The wind, bike hum, footsteps and glide bubble are made for Saffron Drift by `tools/make_desert_sfx.py`.
+- The coin chime, scrap clink, charm bell, landing thump, climb grab, weave shimmer and fire whoomp (coin.wav, scrap.wav, charm.wav, land.wav, grab.wav, weave.wav, fire.wav): made for the game by `tools/make_desert_sfx.py` (0.10.0).
 
 ## Made for this game
 
