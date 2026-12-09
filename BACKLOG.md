@@ -4,6 +4,8 @@ Updated 2026-12-08. BC decides the order. Plan: `PLAN.md`. Brief: `BRIEF.md`.
 
 ## Done
 
+- v0.11.0 (2026-12-08): Landmarks, the first half of the art pass (BC's picks: Tower B, Ship B, Falls B, Ruins C). The Leaning Tower, the Buried Ship, the Dry Falls and its Oasis and all eight ruins are real low-poly models built in Blender from code, in place of the gray boxes. Every climb shape stays the same. The statue ruins got stepped climb shapes that follow the figure. The ship's deck coins follow the deck's slope. New models checks, one per landmark.
+
 - v0.10.0 (2026-12-08): Living basin (BC, 2026-12-08: "Build as proposed" after a full review). Own sounds for coins, scrap, charms, landings, climb grabs, fires and pattern pieces. Landing dust, carpet sand spray, pickup sparkles and a carpet glow on each pattern piece (33 and 34 in part). Lookouts fill the Map (18). New lines from all nine people after the ending, and Rana's free Homecoming gold dye with an 11th achievement (45). Fixed: goals reached before their request now count, the Oasis wet sand at the real pool, damaged-save crashes on an unknown pattern or trail colour, the Map timer, the rock charm fallback, phone rumble (vibrate permission). Kit 1.29.0.
 
 - v0.9.0 (2026-11-20): kit move (kit 1.22.0, kit rule 3). Walking, stamina, wall push and gliding on K6 explore, scrap, coins, upgrades and looks on K7 collect, places found and the revealed map on K9 explore map. Fixed: warm air sank the glide since 0.4.0 (the lift was worked out after gravity). The Map says how much of the basin you have mapped. Full screen by default in the browser (G5.11) and no 60 cap (G6.20) arrive with the kit. Save format unchanged plus the map. New `tests/kit_check.gd` and `tests/draft_check.gd`.
@@ -53,7 +55,10 @@ Updated 2026-12-08. BC decides the order. Plan: `PLAN.md`. Brief: `BRIEF.md`.
 
 ## Next (BC picks after his test)
 
-- Suggested 0.11.0: the art pass. Real shapes for the Leaning Tower, the Buried Ship, the Dry Falls and the ruins, and Meshy people for the nine at camp (G8.5, G8.6: reference art first, BC approves). Then 0.12.0 day and night, which unlocks the dusk homecoming.
+- 2026-12-08: BC asked to plan the art pass. Plan: `ART_PASS_PLAN.md`. Decision page: https://bclark10121-cloud.github.io/bc-decisions/2026-12-08-saffron-drift-art-pass/ Drafts in `art_src/nb_0110/`.
+- BC's art pass picks (2026-12-08): Tower B, Ship B, Falls B, Ruins C, People B, Meshy for six and recolors for three, Icon B. 0.11.0 Landmarks, then 0.12.0 people and the icon.
+- Next, 0.12.0 (BC's release order): the people and the icon. Meshy for Elder Suna and the five keepers, recolors for Taro, Ilo and Noor (People B). The APK icon from Icon B. Then day and night, which unlocks the dusk homecoming.
+- Open from 0.11.0: the ship's bow is flat so its hull sits on the climb shape. A pointed bow needs a stepped blocker at the front. The statue is blockier than Ruins C. The tower is taller and thinner than Tower B (the old box's shape).
 - Open from the 0.10.0 review: per-frame cost on phones (coin and scrap distance loops every frame, every coin spun every frame, HUD strings rebuilt every frame). Measure before changing (idea 36).
 
 - Done in v0.8.0: The Drift (see Done). Still open from its outline: a dusk homecoming once day and night exist, the site names (Red Steps and the rest) if BC wants them.
@@ -67,7 +72,7 @@ Updated 2026-12-08. BC decides the order. Plan: `PLAN.md`. Brief: `BRIEF.md`.
 - BC's feel check on 0.7.0: bike, climbing, gliding, camera, frame rate.
 - A Meshy cross-legged sit or a crouch-on-boost motion for the carpet rider (G8.5), if the standing pose needs more.
 - Meshy people for Elder Suna and the nomads.
-- Real landmark shapes for the tower, the ship and the falls (the art pass, G8.6 reference first).
+- Done in v0.11.0: real landmark shapes for the tower, the ship, the falls and the ruins.
 - Day and night (PLAN.md section 6).
 - The full name check before a wider release (G4.8).
 
