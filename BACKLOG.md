@@ -90,9 +90,9 @@ Updated 2026-12-09. BC decides the order. Plan: `PLAN.md`. Brief: `BRIEF.md`.
 7. Night sky reading: constellations that point to hidden places.
 8. A camp you set up anywhere, to save and rest by a fire.
 
-## From the Sable review (2026-11-18): QoL and gameplay ideas (BC picks by number)
+## From the desert explorer review (2026-11-18): QoL and gameplay ideas (BC picks by number)
 
-Sources: reviews of Sable, A Short Hike, Tchia and Lil Gator Game. Size: S small, M medium, L large. Starred items are the suggested first picks.
+Sources: reviews of four calm exploration games. Size: S small, M medium, L large. Starred items are the suggested first picks.
 
 ### Quality of life
 
@@ -105,7 +105,7 @@ Sources: reviews of Sable, A Short Hike, Tchia and Lil Gator Game. Size: S small
 15. * Request journal in the Menu: each open request, who asked and where to go. S Done in 0.4.0.
 16. The bike rides over to you when called (when it is in view) instead of appearing beside you. M
 17. Glide by choice: a Settings switch so the bubble opens on a press instead of on its own. S
-18. Lookouts fill the Map: reaching the top of the tower or the mast marks nearby places, like Sable's cartographers. M Done in 0.10.0 (tower roof, mast top, Dry Falls lip).
+18. Lookouts fill the Map: reaching the top of the tower or the mast marks nearby places. M Done in 0.10.0 (tower roof, mast top, Dry Falls lip).
 
 ### Movement and fun
 
@@ -113,7 +113,7 @@ Sources: reviews of Sable, A Short Hike, Tchia and Lil Gator Game. Size: S small
 20. Bike tricks in the air: a spin or a flip off a crest, with a little boost as the reward. M
 21. Sand surfing on foot: slide down steep sand on your cloak. Pairs with idea 4 for the bike. M
 22. A flop button: tumble down a dune for fun. No damage. S
-23. Star stones grow stamina: every two stones make climbing last longer, so finds matter (A Short Hike's feathers, Sable's chum eggs). S Done in 0.5.0.
+23. Star stones grow stamina: every two stones make climbing last longer, so finds matter. S Done in 0.5.0.
 24. Rock-top perch: the climber stands neatly on top of a thin rock or post when they reach it. S
 
 ### Things to do
@@ -132,11 +132,11 @@ Sources: reviews of Sable, A Short Hike, Tchia and Lil Gator Game. Size: S small
 33. Music swells at a summit and the first time you ride out of Home Camp. S Own sounds for finds and landings done in 0.10.0. The music swell is still open.
 34. A sand trail behind the bike and a scarf that streams in the wind. M Sand spray and landing dust done in 0.10.0. The scarf is still open.
 35. Rumble on landings, boost and climbing over the top (Xbox controller and phone). S Done in 0.5.0.
-36. * Frame-rate budget: simpler far rocks and a phone check every release (Sable's stutter was its biggest complaint). M
+36. * Frame-rate budget: simpler far rocks and a phone check every release (stutter is the biggest complaint about games of this kind). M
 
-## From the Journey review (2026-11-19): ideas (BC added all nine)
+## From the desert journey review (2026-11-19): ideas (BC added all nine)
 
-Source: Journey (thatgamecompany, 2012). Borrow structure, never content (G4.8): no Journey art, glyph designs or music. Size: S small, M medium, L large.
+Source: a well-known wordless desert journey game. Borrow structure, never content (G4.8): none of its art, glyph designs or music. Size: S small, M medium, L large.
 
 ### Movement
 
@@ -156,7 +156,7 @@ Source: Journey (thatgamecompany, 2012). Borrow structure, never content (G4.8):
 44. Music that follows your speed: extra music layers come in as you go faster or reach key spots. Needs the Patch.gg tracks split into parts (stems). Pairs with idea 33. M
 45. Reward for finishing: a gold carpet dye after the ending, bought with nothing, earned by finishing. Fits coins-buy-looks. S Done in 0.10.0 (Homecoming gold).
 
-Not taken: Journey's silent online companion (needs servers and moderation). A safe offline version, a computer-run nomad who rides with you for a stretch, is open for BC as a later idea.
+Not taken: a silent online companion (needs servers and moderation). A safe offline version, a computer-run nomad who rides with you for a stretch, is open for BC as a later idea.
 
 ## Not planned (they break the pillars)
 
@@ -167,7 +167,7 @@ Not taken: Journey's silent online companion (needs servers and moderation). A s
 ## Decisions from BC
 
 - 2026-11-18: new name Saffron Drift (picked from Threadwind, Dune Post, The Drift, Saffron Drift, Pattern of Home, keeping Glasswind). Story direction "The Drift" for 0.8.0. Name now, story next. Page address changes to saffron-drift.
-- 2026-11-18: the bike becomes a magic carpet, like Aladdin but our own design. Rider stands surf style. Starting look: terracotta desert (terracotta rug, sand border, dark brown zigzags). Black dot on first boost reported (fixed in 0.7.0).
+- 2026-11-18: the bike becomes a magic carpet of our own design. Rider stands surf style. Starting look: terracotta desert (terracotta rug, sand border, dark brown zigzags). Black dot on first boost reported (fixed in 0.7.0).
 
 - 2026-11-18: still no boost smoke on the phone (fixed in 0.6.1). Some pickups should be coins: coins buy looks (bike paint and smoke colors), scrap stays for Kip's upgrades (BC picked the recommended option).
 
@@ -180,5 +180,5 @@ Not taken: Journey's silent online companion (needs servers and moderation). A s
 - 2026-11-18: named Glasswind. Build the 3D driving starter first, then Glasswind from it. Low-poly flat color. Bike sigils as keepsakes.
 - 2026-11-18: keep going to 0.3 and the Game Shelf, then BC tests. Title track B (Ancient Winds). Shelf picture A (riding an arch).
 - 2026-11-18: "go" on Glasswind with the defaults: a gentle climbing stamina limit and the repo slug `glasswind`. The rider waits on BC.
-- 2026-11-19, 1:48 PM: "Add all nine to backlog". Ideas 37 to 45 from the Journey review added.
+- 2026-11-19, 1:48 PM: "Add all nine to backlog". Ideas 37 to 45 from the desert journey review added.
 - 2026-11-20: 0.9.0 open idea: shade the parts of the Map you have not seen yet (the kit map already tracks them).
